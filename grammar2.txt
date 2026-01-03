@@ -1,0 +1,18 @@
+5
+S cMNc
+M aMa
+M b
+N bNb
+N a
+caabaabbabbc
+caaabbbc
+caabaabbbabbbc
+cabc
+cbac
+cc
+cabba
+cabababcc
+cabababc
+bac
+ccaabaababcc
+cbbbabbc

@@ -1,0 +1,15 @@
+2
+S xSy
+S y
+xxxyyyy
+xxyy
+yyx
+xxxyyyyy
+xxxxyyyyy
+xyy
+xyxy
+xxyyy
+xxy
+xxxxxxxxyyyyyyyyy
+x
+xy

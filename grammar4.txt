@@ -1,0 +1,17 @@
+4
+S xMy
+S yMx
+M xy
+M yx
+xy
+xxyy
+yx
+yyxx
+xyxy
+xxxyyy
+yxxy
+yxyx
+yyyy
+xyyx
+xyxyxy
+y
